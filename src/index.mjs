@@ -2,7 +2,7 @@ import dotenv from 'dotenv';
 import path from 'path';
 
 dotenv.config({ path: path.resolve('./src/.env') }); // points to your .env in src
-console.log('JWT Secret:', process.env.JWT_SECRET);  // this should now print your key
+
 
 
 import express from 'express';
